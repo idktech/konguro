@@ -91,7 +91,9 @@
         <!-- Intro -->
 
         <!-- button top -->
-        <button id="myBtn" class="icon-refresh scroll-top" title="Към Началото"></button>
+        <button id="myBtn" class="scroll-top" title="Към Началото" aria-label="Към началото" onclick="topFunction()">
+            <i class="fa fa-arrow-up" aria-hidden="true"></i>
+        </button>
         
         <!-- Intro -->
         <section id="intro" class="intro">
@@ -926,8 +928,10 @@
 
             // When the user clicks on the button, scroll to the top of the document
             function topFunction() {
-                document.body.scrollTop = 0;
-                document.documentElement.scrollTop = 0;
+                window.scrollTo({
+                    top: 0,
+                    behavior: "smooth"
+                });
             }
         </script>
 
