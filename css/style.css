@@ -4140,9 +4140,83 @@ form .error {
     
   }
 
+#myBtn i {
+    margin: 0;
+}
+
 #myBtn:hover {
     background-color: #555;
   }   
+
+html.food-page {
+    scroll-behavior: smooth;
+}
+
+#menu {
+    scroll-margin-top: 70px;
+}
+
+.food-menu-panel {
+    height: 100%;
+    padding: 30px;
+    background: #fff;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+}
+
+.food-menu-heading {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.food-menu-heading i {
+    color: #17a697;
+    font-size: 30px;
+}
+
+.food-menu-heading h4 {
+    margin-top: 15px;
+}
+
+.food-menu-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.food-menu-list li {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.food-menu-list li:last-child {
+    border-bottom: 0;
+}
+
+.food-menu-list strong {
+    flex-shrink: 0;
+    color: #17a697;
+    font-weight: 600;
+}
+
+.food-menu-photo {
+    display: block;
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.food-menu-note {
+    padding: 20px 10px;
+}
+
+.food-menu-note .btn {
+    margin-top: 15px;
+}
+
 #testimonials {
     height: 800px;
 }
